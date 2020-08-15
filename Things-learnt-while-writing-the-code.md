@@ -2,6 +2,8 @@
 
 * **Subscriptions** are queries that get the results asynchronously when they are ready. They get updated through asynchronous callbacks when the result from the server is ready.
 
+* Fragments contain definitions of types that can be reused in queries
+
 * The repository contains code that uses the [**GraphQL-Java**](https://www.graphql-java.com/tutorials/getting-started-with-spring-boot/) library with support for Spring Boot. 
 
 * The library uses a set of conventions for the classes, for e.g., **GraphQLProvider** is the main class that builds the schemas and uses **GraphQLDataFetchers** to resolve the fields in the schema. 
